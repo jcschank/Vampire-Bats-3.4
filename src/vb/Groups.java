@@ -1,0 +1,5 @@
+package vb;
+
+public enum Groups {
+ FISSION_FUSION,FISSION_MIGRATION, FISSION_EXTINCTION
+}
